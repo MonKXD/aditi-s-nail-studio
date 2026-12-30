@@ -1,0 +1,41 @@
+# Keys and settings
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Private studio data
+/private/
+/data/
+/datasets/
+/photos/
+*.csv
+*.xlsx
+*.xls
+
+# Trained models (share outside Git until agreed)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# App builds
+node_modules/
+.expo/
+dist/
+build/
+*.apk
+*.aab
+*.ipa
+
+# Computer files
+.DS_Store
+*.log
