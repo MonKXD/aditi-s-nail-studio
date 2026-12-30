@@ -1,7 +1,7 @@
 # Phase 0 plan: setup and camera test
 
 Checked on 30 December 2026. Follows section 17 of [MASTER-PROMPT.md](../MASTER-PROMPT.md).
-**Status: waiting for approval.** No app code has been written yet.
+**Status: approved on 30 December 2026.** Changes since: the test server will be in the client's account, and iPhone builds are made on a Mac. See [DECISIONS.md](DECISIONS.md).
 
 ## 1. What was inspected
 

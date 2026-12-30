@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Aditi's Nail Studio",
+    "slug": "aditis-nail-studio",
+    "version": "0.1.0",
+    "orientation": "default",
+    "scheme": "aditisnailstudio",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "icon": "./assets/images/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aditisnailstudio.app",
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "com.aditisnailstudio.app",
+      "allowBackup": false,
+      "permissions": ["android.permission.CAMERA"],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#7A1F3D"
+      }
+    },
+    "plugins": [
+      ["expo-router", { "sitemap": false }],
+      "expo-localization",
+      "expo-secure-store",
+      ["expo-splash-screen", { "backgroundColor": "#FBF7F4", "image": "./assets/images/splash-icon.png", "imageWidth": 140 }],
+      ["expo-local-authentication", { "faceIDPermission": "Used to unlock the studio's private screens after a customer has used the phone." }],
+      ["expo-build-properties", { "android": { "minSdkVersion": 26 } }],
+      "./plugins/with-camera-usage"
+    ],
+    "experiments": { "typedRoutes": true, "reactCompiler": false }
+  }
+}

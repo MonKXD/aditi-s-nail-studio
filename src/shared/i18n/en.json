@@ -1,0 +1,95 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "tryAgain": "Try again",
+    "signOut": "Sign out",
+    "back": "Back",
+    "somethingWrong": "Something went wrong"
+  },
+  "offline": "No internet. Changes can't be saved right now.",
+  "preview": "Preview only. No real studio data.",
+  "tabs": {
+    "dashboard": "Dashboard",
+    "today": "Today",
+    "customers": "Customers",
+    "tryOn": "Try-on",
+    "billing": "Billing",
+    "more": "More"
+  },
+  "notBuilt": {
+    "title": "Not built yet",
+    "dashboard": "Your private view of bookings, money and alerts will be here.",
+    "today": "Today's bookings and visits will be here.",
+    "customers": "Customer records and visit history will be here.",
+    "tryOn": "Nail colours on the customer's own hand will be here.",
+    "billing": "Prices, payments and invoices will be here."
+  },
+  "login": {
+    "title": "Welcome",
+    "subtitle": "Sign in with the account the studio gave you.",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "wrongDetails": "That email or password is not right.",
+    "noConnection": "Could not reach the studio's server. Check the internet and try again.",
+    "failed": "Could not sign in. Please try again in a few minutes."
+  },
+  "setup": {
+    "title": "Not connected yet",
+    "body": "This test app has no studio server. Real sign-in starts working once one is added.",
+    "previewOwner": "Preview as owner",
+    "previewStaff": "Preview as staff"
+  },
+  "noAccess": {
+    "title": "No studio access",
+    "body": "This account is not on the studio's team, or its access was turned off. Ask the owner."
+  },
+  "unavailable": {
+    "title": "Can't open the studio",
+    "body": "We could not check your access. Check the internet and try again."
+  },
+  "customerMode": {
+    "start": "Hand phone to customer",
+    "startHelp": "Locks the app to try-on until you unlock it.",
+    "title": "Try on a look",
+    "staffUnlock": "Staff unlock",
+    "unlockPrompt": "Unlock the studio app",
+    "needsLockTitle": "Set a phone lock first",
+    "needsLockBody": "Add a passcode, fingerprint or face unlock in the phone's settings. Without one, a customer could unlock the app."
+  },
+  "more": {
+    "account": "Account",
+    "language": "Language",
+    "english": "English",
+    "testTools": "Test tools",
+    "crashTest": "Send a test error report",
+    "crashSent": "Test report sent.",
+    "crashOff": "Error reports are turned off in this app."
+  },
+  "cameraTest": {
+    "open": "Camera test",
+    "title": "Camera test",
+    "help": "Technical test only. It finds finger joints, not nails. Hold one hand upright so it fills the square.",
+    "permission": "Allow the camera to run this test. Video stays on this phone.",
+    "allow": "Allow camera",
+    "openSettings": "Open phone settings",
+    "noCamera": "No back camera was found on this phone.",
+    "start": "Start 5-minute test",
+    "stop": "Stop test",
+    "share": "Share result",
+    "running": "Running",
+    "finished": "Finished",
+    "stoppedEarly": "Stopped early",
+    "time": "Time",
+    "averageSpeed": "Average speed",
+    "slowestSpeed": "Slowest 5 seconds",
+    "typicalWork": "Typical work per frame",
+    "slowWork": "Slow frames (95th percentile)",
+    "handFound": "Hand found",
+    "errors": "Errors",
+    "fps": "{{value}} frames/sec",
+    "ms": "{{value}} ms",
+    "percent": "{{value}}%",
+    "seconds": "{{value}} sec"
+  }
+}
