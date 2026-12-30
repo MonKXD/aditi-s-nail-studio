@@ -5,7 +5,6 @@ import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Linking, Share, StyleSheet, Text, View } from 'react-native';
-import { useTensorflowModel } from 'react-native-fast-tflite';
 import {
   CommonResolutions,
   useCameraDevice,
@@ -22,6 +21,7 @@ import { Body, Button, Card, Loading, Screen } from '@/shared/ui';
 
 import { modelPointToFrame } from './frame-geometry';
 import { summarise, type FrameSample, type RunSummary } from './run-stats';
+import { useBundledModel } from './use-bundled-model';
 
 /*
  * Phase 0 technical test: do the camera, a TFLite model and Skia run together on one frame?
@@ -67,7 +67,7 @@ function CameraTest() {
   useKeepAwake();
   const { t } = useTranslation();
   const device = useCameraDevice('back');
-  const loadedModel = useTensorflowModel(handModel, []);
+  const { model, error: modelError } = useBundledModel(handModel);
   const loadedResizer = useResizer({
     width: MODEL_SIZE,
     height: MODEL_SIZE,
@@ -76,7 +76,6 @@ function CameraTest() {
     scaleMode: 'cover',
     pixelLayout: 'interleaved',
   });
-  const model = loadedModel.model;
   const resizer = loadedResizer.resizer;
 
   const samples = useRef<FrameSample[]>([]);
@@ -180,12 +179,7 @@ function CameraTest() {
     [model, resizer, onProblem, onSample],
   );
 
-  const setupError =
-    loadedModel.state === 'error'
-      ? loadedModel.error.message
-      : loadedResizer.state === 'error'
-        ? loadedResizer.error.message
-        : null;
+  const setupError = modelError ?? loadedResizer.error?.message ?? null;
 
   if (setupError) return <Body tone="error">{setupError}</Body>;
   if (!device) return <Body tone="error">{t('cameraTest.noCamera')}</Body>;

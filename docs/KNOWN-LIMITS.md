@@ -2,8 +2,10 @@
 
 **Not proven**
 - The app has not run on any real phone yet. The camera test decides whether the camera approach stays.
+- The Android release build compiles with the camera, model and drawing parts together (30 December 2026). The iPhone build has not been compiled; that needs the Mac.
 - No Android phone is available for testing yet. Phase 0 can't be finished without one.
 - Sign-in has been tested only against a stand-in, not a real server.
+- Checks on GitHub had not started when Phase 0's first code was pushed. The same checks pass on a clean copy.
 
 **Not built yet in Phase 0**
 - Google sign-in. It needs the server and Google keys. Apple may then also require its own sign-in on iPhone.
